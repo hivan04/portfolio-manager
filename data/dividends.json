@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-08T06:10:48.490467+00:00",
+  "generatedAt": "2026-12-09T03:51:02.759387+00:00",
   "currency": "GBP",
   "dividends": [
+    {
+      "Ticker": "JNJ_US_EQ",
+      "Paid on": "2026-12-08",
+      "Amount": 0.43,
+      "Quantity": 0.59183053,
+      "Per share": 1.34,
+      "Type": "DIVIDEND",
+      "Reference": "d74f0212-f39e-41b7-a676-99495cfdddb5",
+      "Name": "Johnson & Johnson",
+      "Currency": "GBP"
+    },
     {
       "Ticker": "SHW_US_EQ",
       "Paid on": "2026-12-04",
@@ -11,17 +22,6 @@
       "Type": "DIVIDEND",
       "Reference": "33d22ad0-bf05-4d19-aa4d-d0f5c6719425",
       "Name": "Sherwin-Williams",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "GWW_US_EQ",
-      "Paid on": "2026-12-01",
-      "Amount": 0.14,
-      "Quantity": 0.10445851,
-      "Per share": 2.49,
-      "Type": "DIVIDEND",
-      "Reference": "3f6fcba2-d441-4f58-b634-cb923ef7bda7",
-      "Name": "WW Grainger",
       "Currency": "GBP"
     },
     {
@@ -36,6 +36,17 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "GWW_US_EQ",
+      "Paid on": "2026-12-01",
+      "Amount": 0.14,
+      "Quantity": 0.10445851,
+      "Per share": 2.49,
+      "Type": "DIVIDEND",
+      "Reference": "3f6fcba2-d441-4f58-b634-cb923ef7bda7",
+      "Name": "WW Grainger",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "CF_US_EQ",
       "Paid on": "2026-11-30",
       "Amount": 0.43,
@@ -47,17 +58,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "LTC_US_EQ",
-      "Paid on": "2026-11-30",
-      "Amount": 0.39,
-      "Quantity": 3.81488812,
-      "Per share": 0.19,
-      "Type": "DIVIDEND",
-      "Reference": "35cc700f-f092-416b-9b10-78ef5ee725ef",
-      "Name": "LTC Properties",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "GOOD_US_EQ",
       "Paid on": "2026-11-30",
       "Amount": 0.73,
@@ -66,6 +66,17 @@
       "Type": "DIVIDEND",
       "Reference": "731f4413-fee9-4b8b-9f92-5178f490a75b",
       "Name": "Gladstone Commercial",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "LTC_US_EQ",
+      "Paid on": "2026-11-30",
+      "Amount": 0.39,
+      "Quantity": 3.81488812,
+      "Per share": 0.19,
+      "Type": "DIVIDEND",
+      "Reference": "35cc700f-f092-416b-9b10-78ef5ee725ef",
+      "Name": "LTC Properties",
       "Currency": "GBP"
     },
     {
@@ -179,17 +190,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "AXP_US_EQ",
-      "Paid on": "2026-11-10",
-      "Amount": 1.15,
-      "Quantity": 2.330043,
-      "Per share": 0.95,
-      "Type": "DIVIDEND",
-      "Reference": "ebb55fb2-97cf-419a-9c45-6d9eabfe04d3",
-      "Name": "AXP_US_EQ",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "AGNC_US_EQ",
       "Paid on": "2026-11-10",
       "Amount": 0.83,
@@ -198,6 +198,17 @@
       "Type": "DIVIDEND",
       "Reference": "fec9ff58-4bfc-4f97-9d6d-9835e584f649",
       "Name": "AGNC Investment",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "AXP_US_EQ",
+      "Paid on": "2026-11-10",
+      "Amount": 1.15,
+      "Quantity": 2.330043,
+      "Per share": 0.95,
+      "Type": "DIVIDEND",
+      "Reference": "ebb55fb2-97cf-419a-9c45-6d9eabfe04d3",
+      "Name": "AXP_US_EQ",
       "Currency": "GBP"
     },
     {
@@ -344,17 +355,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ROP_US_EQ",
-      "Paid on": "2026-10-21",
-      "Amount": 0.2,
-      "Quantity": 0.42010405,
-      "Per share": 0.91,
-      "Type": "DIVIDEND",
-      "Reference": "367412f9-b539-4940-a485-053fd2e10d6f",
-      "Name": "Roper Technologies",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "CSCO_US_EQ",
       "Paid on": "2026-10-21",
       "Amount": 5.45,
@@ -363,6 +363,17 @@
       "Type": "DIVIDEND",
       "Reference": "41939380-5a37-4814-8fbc-9691cc63cb89",
       "Name": "Cisco Systems",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "ROP_US_EQ",
+      "Paid on": "2026-10-21",
+      "Amount": 0.2,
+      "Quantity": 0.42010405,
+      "Per share": 0.91,
+      "Type": "DIVIDEND",
+      "Reference": "367412f9-b539-4940-a485-053fd2e10d6f",
+      "Name": "Roper Technologies",
       "Currency": "GBP"
     },
     {
@@ -388,6 +399,17 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "MAIN_US_EQ",
+      "Paid on": "2026-10-15",
+      "Amount": 0.38,
+      "Quantity": 2.70722512,
+      "Per share": 0.265,
+      "Type": "DIVIDEND",
+      "Reference": "eff553e7-a61a-4df9-b9ae-692e643c93e4",
+      "Name": "Main Street Capital",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "CAH_US_EQ",
       "Paid on": "2026-10-15",
       "Amount": 0.17,
@@ -407,17 +429,6 @@
       "Type": "DIVIDEND",
       "Reference": "4d3c18f3-3a16-400b-bcb8-e95a1a62334e",
       "Name": "Realty Income",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "MAIN_US_EQ",
-      "Paid on": "2026-10-15",
-      "Amount": 0.38,
-      "Quantity": 2.70722512,
-      "Per share": 0.265,
-      "Type": "DIVIDEND",
-      "Reference": "eff553e7-a61a-4df9-b9ae-692e643c93e4",
-      "Name": "Main Street Capital",
       "Currency": "GBP"
     },
     {
@@ -498,17 +509,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ADP_US_EQ",
-      "Paid on": "2026-10-01",
-      "Amount": 0.69,
-      "Quantity": 0.63422137,
-      "Per share": 1.7,
-      "Type": "DIVIDEND",
-      "Reference": "f48d57c7-2b63-45de-8d00-eb2818d7aad9",
-      "Name": "Automatic Data Processing",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "KO_US_EQ",
       "Paid on": "2026-10-01",
       "Amount": 0.59,
@@ -531,25 +531,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "LTC_US_EQ",
-      "Paid on": "2026-09-30",
-      "Amount": 0.47,
-      "Quantity": 3.81488812,
-      "Per share": 0.19,
+      "Ticker": "ADP_US_EQ",
+      "Paid on": "2026-10-01",
+      "Amount": 0.69,
+      "Quantity": 0.63422137,
+      "Per share": 1.7,
       "Type": "DIVIDEND",
-      "Reference": "7df0fa7c-004b-4e90-86a8-4b2ab56a8cb8",
-      "Name": "LTC Properties",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "GOOD_US_EQ",
-      "Paid on": "2026-09-30",
-      "Amount": 0.73,
-      "Quantity": 11.40066159,
-      "Per share": 0.1,
-      "Type": "DIVIDEND",
-      "Reference": "8418bf2e-2dd4-4e78-ade2-4b39976929d1",
-      "Name": "Gladstone Commercial",
+      "Reference": "f48d57c7-2b63-45de-8d00-eb2818d7aad9",
+      "Name": "Automatic Data Processing",
       "Currency": "GBP"
     },
     {
@@ -572,6 +561,28 @@
       "Type": "DIVIDEND",
       "Reference": "bbf4eb5e-3820-4775-a759-c9e4b005294f",
       "Name": "PepsiCo",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "LTC_US_EQ",
+      "Paid on": "2026-09-30",
+      "Amount": 0.47,
+      "Quantity": 3.81488812,
+      "Per share": 0.19,
+      "Type": "DIVIDEND",
+      "Reference": "7df0fa7c-004b-4e90-86a8-4b2ab56a8cb8",
+      "Name": "LTC Properties",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "GOOD_US_EQ",
+      "Paid on": "2026-09-30",
+      "Amount": 0.73,
+      "Quantity": 11.40066159,
+      "Per share": 0.1,
+      "Type": "DIVIDEND",
+      "Reference": "8418bf2e-2dd4-4e78-ade2-4b39976929d1",
+      "Name": "Gladstone Commercial",
       "Currency": "GBP"
     },
     {
@@ -685,17 +696,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "O_US_EQ",
-      "Paid on": "2026-09-15",
-      "Amount": 0.39,
-      "Quantity": 2.27580753,
-      "Per share": 0.271,
-      "Type": "DIVIDEND",
-      "Reference": "d46c9c07-ac1a-484c-983e-de73fbeddc6d",
-      "Name": "Realty Income",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "LLOYl_EQ",
       "Paid on": "2026-09-15",
       "Amount": 16.03,
@@ -729,6 +729,17 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "O_US_EQ",
+      "Paid on": "2026-09-15",
+      "Amount": 0.39,
+      "Quantity": 2.27580753,
+      "Per share": 0.271,
+      "Type": "DIVIDEND",
+      "Reference": "d46c9c07-ac1a-484c-983e-de73fbeddc6d",
+      "Name": "Realty Income",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "GOOGL_US_EQ",
       "Paid on": "2026-09-14",
       "Amount": 0.28,
@@ -740,17 +751,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "PPG_US_EQ",
-      "Paid on": "2026-09-11",
-      "Amount": 0.54,
-      "Quantity": 1.16558147,
-      "Per share": 0.74,
-      "Type": "DIVIDEND",
-      "Reference": "98cfabb5-19b0-4a11-9b4b-5f6261fd3941",
-      "Name": "PPG Industries",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "SHW_US_EQ",
       "Paid on": "2026-09-11",
       "Amount": 0.22,
@@ -759,6 +759,17 @@
       "Type": "DIVIDEND",
       "Reference": "0974a289-519a-4198-8042-8f5f5d3e0932",
       "Name": "Sherwin-Williams",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "PPG_US_EQ",
+      "Paid on": "2026-09-11",
+      "Amount": 0.54,
+      "Quantity": 1.16558147,
+      "Per share": 0.74,
+      "Type": "DIVIDEND",
+      "Reference": "98cfabb5-19b0-4a11-9b4b-5f6261fd3941",
+      "Name": "PPG Industries",
       "Currency": "GBP"
     },
     {
@@ -1048,17 +1059,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "MA_US_EQ",
-      "Paid on": "2026-08-07",
-      "Amount": 0.15,
-      "Quantity": 0.28038062,
-      "Per share": 0.87,
-      "Type": "DIVIDEND",
-      "Reference": "63b3ffe3-4d2a-4a61-a69e-c018147fec52",
-      "Name": "Mastercard",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "PNR_US_EQ",
       "Paid on": "2026-08-07",
       "Amount": 0.37,
@@ -1067,6 +1067,17 @@
       "Type": "DIVIDEND",
       "Reference": "64ad2277-c13a-4437-b92d-829ace5c3f90",
       "Name": "Pentair",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "MA_US_EQ",
+      "Paid on": "2026-08-07",
+      "Amount": 0.15,
+      "Quantity": 0.28038062,
+      "Per share": 0.87,
+      "Type": "DIVIDEND",
+      "Reference": "63b3ffe3-4d2a-4a61-a69e-c018147fec52",
+      "Name": "Mastercard",
       "Currency": "GBP"
     },
     {
