@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-17T00:26:42.338262+00:00",
+  "generatedAt": "2026-12-17T22:21:18.406442+00:00",
   "currency": "GBP",
   "dividends": [
+    {
+      "Ticker": "HSBAl_EQ",
+      "Paid on": "2026-12-17",
+      "Amount": 13.57,
+      "Quantity": 176.393183,
+      "Per share": 7.6926,
+      "Type": "DIVIDEND",
+      "Reference": "b5cd90f3-c3b2-4b35-9120-db84261c3427",
+      "Name": "HSBC",
+      "Currency": "GBP"
+    },
     {
       "Ticker": "DUK_US_EQ",
       "Paid on": "2026-12-16",
@@ -11,6 +22,39 @@
       "Type": "DIVIDEND",
       "Reference": "8f637f64-b200-4f1f-8513-96100a5c0a44",
       "Name": "Duke Energy",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "MCD_US_EQ",
+      "Paid on": "2026-12-15",
+      "Amount": 0.26,
+      "Quantity": 0.24236298,
+      "Per share": 1.93,
+      "Type": "DIVIDEND",
+      "Reference": "30f9ada7-dc2f-4a49-ba83-3a7934fcae15",
+      "Name": "McDonald's",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "MAIN_US_EQ",
+      "Paid on": "2026-12-15",
+      "Amount": 0.39,
+      "Quantity": 2.70722512,
+      "Per share": 0.265,
+      "Type": "DIVIDEND",
+      "Reference": "17dacce0-2efc-4d36-b3b4-676ee586b6e0",
+      "Name": "Main Street Capital",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "LCLN_US_EQ",
+      "Paid on": "2026-12-15",
+      "Amount": 4.4,
+      "Quantity": 115.0,
+      "Per share": 0.07,
+      "Type": "DIVIDEND",
+      "Reference": "e3834cee-35d0-440c-b783-f6b1fb2bcc5a",
+      "Name": "Lincoln International",
       "Currency": "GBP"
     },
     {
@@ -33,39 +77,6 @@
       "Type": "DIVIDEND",
       "Reference": "9e19025f-da09-40a4-b1a6-85c01eca5bd9",
       "Name": "Coca-Cola",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "MCD_US_EQ",
-      "Paid on": "2026-12-15",
-      "Amount": 0.26,
-      "Quantity": 0.24236298,
-      "Per share": 1.93,
-      "Type": "DIVIDEND",
-      "Reference": "30f9ada7-dc2f-4a49-ba83-3a7934fcae15",
-      "Name": "McDonald's",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "LCLN_US_EQ",
-      "Paid on": "2026-12-15",
-      "Amount": 4.4,
-      "Quantity": 115.0,
-      "Per share": 0.07,
-      "Type": "DIVIDEND",
-      "Reference": "e3834cee-35d0-440c-b783-f6b1fb2bcc5a",
-      "Name": "Lincoln International",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "MAIN_US_EQ",
-      "Paid on": "2026-12-15",
-      "Amount": 0.39,
-      "Quantity": 2.70722512,
-      "Per share": 0.265,
-      "Type": "DIVIDEND",
-      "Reference": "17dacce0-2efc-4d36-b3b4-676ee586b6e0",
-      "Name": "Main Street Capital",
       "Currency": "GBP"
     },
     {
@@ -179,17 +190,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "AFL_US_EQ",
-      "Paid on": "2026-12-01",
-      "Amount": 0.39,
-      "Quantity": 1.17949395,
-      "Per share": 0.61,
-      "Type": "DIVIDEND",
-      "Reference": "ea66577c-e208-4488-9a98-7088e702983e",
-      "Name": "Aflac",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "GWW_US_EQ",
       "Paid on": "2026-12-01",
       "Amount": 0.14,
@@ -198,6 +198,17 @@
       "Type": "DIVIDEND",
       "Reference": "3f6fcba2-d441-4f58-b634-cb923ef7bda7",
       "Name": "WW Grainger",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "AFL_US_EQ",
+      "Paid on": "2026-12-01",
+      "Amount": 0.39,
+      "Quantity": 1.17949395,
+      "Per share": 0.61,
+      "Type": "DIVIDEND",
+      "Reference": "ea66577c-e208-4488-9a98-7088e702983e",
+      "Name": "Aflac",
       "Currency": "GBP"
     },
     {
@@ -344,17 +355,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "NUE_US_EQ",
-      "Paid on": "2026-11-10",
-      "Amount": 0.16,
-      "Quantity": 0.5550481,
-      "Per share": 0.56,
-      "Type": "DIVIDEND",
-      "Reference": "fd1b7246-95d3-44d9-af4f-933ab38498ff",
-      "Name": "Nucor",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "AXP_US_EQ",
       "Paid on": "2026-11-10",
       "Amount": 1.15,
@@ -374,6 +374,17 @@
       "Type": "DIVIDEND",
       "Reference": "fec9ff58-4bfc-4f97-9d6d-9835e584f649",
       "Name": "AGNC Investment",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "NUE_US_EQ",
+      "Paid on": "2026-11-10",
+      "Amount": 0.16,
+      "Quantity": 0.5550481,
+      "Per share": 0.56,
+      "Type": "DIVIDEND",
+      "Reference": "fd1b7246-95d3-44d9-af4f-933ab38498ff",
+      "Name": "Nucor",
       "Currency": "GBP"
     },
     {
@@ -410,14 +421,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "BMY_US_EQ",
+      "Ticker": "TD_US_EQ",
       "Paid on": "2026-11-02",
-      "Amount": 0.82,
-      "Quantity": 2.50421091,
-      "Per share": 0.63,
+      "Amount": 0.59,
+      "Quantity": 1.1533463,
+      "Per share": 0.8011731464,
       "Type": "DIVIDEND",
-      "Reference": "171169a2-f2f4-4183-8e9e-257a2b320c81",
-      "Name": "Bristol-Myers Squibb",
+      "Reference": "9a0d6f9b-0fc0-4f8f-9950-c45a17e1a339",
+      "Name": "Toronto-Dominion Bank",
       "Currency": "GBP"
     },
     {
@@ -432,25 +443,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "TD_US_EQ",
+      "Ticker": "BMY_US_EQ",
       "Paid on": "2026-11-02",
-      "Amount": 0.59,
-      "Quantity": 1.1533463,
-      "Per share": 0.8011731464,
+      "Amount": 0.82,
+      "Quantity": 2.50421091,
+      "Per share": 0.63,
       "Type": "DIVIDEND",
-      "Reference": "9a0d6f9b-0fc0-4f8f-9950-c45a17e1a339",
-      "Name": "Toronto-Dominion Bank",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "GOOD_US_EQ",
-      "Paid on": "2026-10-30",
-      "Amount": 0.6,
-      "Quantity": 11.40066159,
-      "Per share": 0.1,
-      "Type": "DIVIDEND",
-      "Reference": "05f5f0fe-42e5-4fad-8db2-ae9918697861",
-      "Name": "Gladstone Commercial",
+      "Reference": "171169a2-f2f4-4183-8e9e-257a2b320c81",
+      "Name": "Bristol-Myers Squibb",
       "Currency": "GBP"
     },
     {
@@ -462,6 +462,17 @@
       "Type": "DIVIDEND",
       "Reference": "6dfa03cd-34ed-4810-ba17-3150ff66123a",
       "Name": "LTC Properties",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "GOOD_US_EQ",
+      "Paid on": "2026-10-30",
+      "Amount": 0.6,
+      "Quantity": 11.40066159,
+      "Per share": 0.1,
+      "Type": "DIVIDEND",
+      "Reference": "05f5f0fe-42e5-4fad-8db2-ae9918697861",
+      "Name": "Gladstone Commercial",
       "Currency": "GBP"
     },
     {
@@ -542,28 +553,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ECL_US_EQ",
-      "Paid on": "2026-10-15",
-      "Amount": 0.2,
-      "Quantity": 0.50675322,
-      "Per share": 0.73,
-      "Type": "DIVIDEND",
-      "Reference": "0ac8b185-68d0-42c4-a9bd-915635ede2a5",
-      "Name": "Ecolab",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "MAIN_US_EQ",
-      "Paid on": "2026-10-15",
-      "Amount": 0.38,
-      "Quantity": 2.70722512,
-      "Per share": 0.265,
-      "Type": "DIVIDEND",
-      "Reference": "eff553e7-a61a-4df9-b9ae-692e643c93e4",
-      "Name": "Main Street Capital",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "CAH_US_EQ",
       "Paid on": "2026-10-15",
       "Amount": 0.17,
@@ -586,6 +575,28 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "MAIN_US_EQ",
+      "Paid on": "2026-10-15",
+      "Amount": 0.38,
+      "Quantity": 2.70722512,
+      "Per share": 0.265,
+      "Type": "DIVIDEND",
+      "Reference": "eff553e7-a61a-4df9-b9ae-692e643c93e4",
+      "Name": "Main Street Capital",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "ECL_US_EQ",
+      "Paid on": "2026-10-15",
+      "Amount": 0.2,
+      "Quantity": 0.50675322,
+      "Per share": 0.73,
+      "Type": "DIVIDEND",
+      "Reference": "0ac8b185-68d0-42c4-a9bd-915635ede2a5",
+      "Name": "Ecolab",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "ADC_US_EQ",
       "Paid on": "2026-10-14",
       "Amount": 0.26,
@@ -597,17 +608,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ITW_US_EQ",
-      "Paid on": "2026-10-09",
-      "Amount": 0.47,
-      "Quantity": 0.51881442,
-      "Per share": 1.72,
-      "Type": "DIVIDEND",
-      "Reference": "55c717c5-6c43-4121-be07-38c71278ec44",
-      "Name": "Illinois Tool Works",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "AGNC_US_EQ",
       "Paid on": "2026-10-09",
       "Amount": 0.84,
@@ -616,6 +616,17 @@
       "Type": "DIVIDEND",
       "Reference": "77335fde-3131-4d72-8683-544c9074e319",
       "Name": "AGNC Investment",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "ITW_US_EQ",
+      "Paid on": "2026-10-09",
+      "Amount": 0.47,
+      "Quantity": 0.51881442,
+      "Per share": 1.72,
+      "Type": "DIVIDEND",
+      "Reference": "55c717c5-6c43-4121-be07-38c71278ec44",
+      "Name": "Illinois Tool Works",
       "Currency": "GBP"
     },
     {
@@ -927,17 +938,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "EMR_US_EQ",
-      "Paid on": "2026-09-10",
-      "Amount": 0.32,
-      "Quantity": 0.90543241,
-      "Per share": 0.555,
-      "Type": "DIVIDEND",
-      "Reference": "f02c7738-41ac-4108-a7ed-512b88cb3f08",
-      "Name": "Emerson Electric",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "IBM_US_EQ",
       "Paid on": "2026-09-10",
       "Amount": 1.18,
@@ -960,14 +960,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "CVX_US_EQ",
+      "Ticker": "EMR_US_EQ",
       "Paid on": "2026-09-10",
-      "Amount": 0.88,
-      "Quantity": 0.7905852,
-      "Per share": 1.78,
+      "Amount": 0.32,
+      "Quantity": 0.90543241,
+      "Per share": 0.555,
       "Type": "DIVIDEND",
-      "Reference": "d15b0394-0840-44df-ac77-e36d3f479cbe",
-      "Name": "Chevron",
+      "Reference": "f02c7738-41ac-4108-a7ed-512b88cb3f08",
+      "Name": "Emerson Electric",
       "Currency": "GBP"
     },
     {
@@ -979,6 +979,17 @@
       "Type": "DIVIDEND",
       "Reference": "be079bc4-1c12-439d-9d7e-3e3461b6fc3e",
       "Name": "Microsoft",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "CVX_US_EQ",
+      "Paid on": "2026-09-10",
+      "Amount": 0.88,
+      "Quantity": 0.7905852,
+      "Per share": 1.78,
+      "Type": "DIVIDEND",
+      "Reference": "d15b0394-0840-44df-ac77-e36d3f479cbe",
+      "Name": "Chevron",
       "Currency": "GBP"
     },
     {
@@ -1026,25 +1037,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "LTC_US_EQ",
+      "Ticker": "CF_US_EQ",
       "Paid on": "2026-08-31",
-      "Amount": 0.45,
-      "Quantity": 3.81488812,
-      "Per share": 0.19,
+      "Amount": 0.5,
+      "Quantity": 1.32559468,
+      "Per share": 0.6,
       "Type": "DIVIDEND",
-      "Reference": "c5df0d36-5cb4-42c2-bc0a-23a7108114f7",
-      "Name": "LTC Properties",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "GOOD_US_EQ",
-      "Paid on": "2026-08-31",
-      "Amount": 0.72,
-      "Quantity": 11.40066159,
-      "Per share": 0.1,
-      "Type": "DIVIDEND",
-      "Reference": "a5f82ad9-21c2-41e6-986f-0bd909e76796",
-      "Name": "Gladstone Commercial",
+      "Reference": "90d86503-bd94-4bd4-a1f0-0ce94e6e3edf",
+      "Name": "CF Industries",
       "Currency": "GBP"
     },
     {
@@ -1059,14 +1059,25 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "CF_US_EQ",
+      "Ticker": "GOOD_US_EQ",
       "Paid on": "2026-08-31",
-      "Amount": 0.5,
-      "Quantity": 1.32559468,
-      "Per share": 0.6,
+      "Amount": 0.72,
+      "Quantity": 11.40066159,
+      "Per share": 0.1,
       "Type": "DIVIDEND",
-      "Reference": "90d86503-bd94-4bd4-a1f0-0ce94e6e3edf",
-      "Name": "CF Industries",
+      "Reference": "a5f82ad9-21c2-41e6-986f-0bd909e76796",
+      "Name": "Gladstone Commercial",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "LTC_US_EQ",
+      "Paid on": "2026-08-31",
+      "Amount": 0.45,
+      "Quantity": 3.81488812,
+      "Per share": 0.19,
+      "Type": "DIVIDEND",
+      "Reference": "c5df0d36-5cb4-42c2-bc0a-23a7108114f7",
+      "Name": "LTC Properties",
       "Currency": "GBP"
     },
     {
@@ -1114,17 +1125,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "PG_US_EQ",
-      "Paid on": "2026-08-17",
-      "Amount": 0.63,
-      "Quantity": 0.91637352,
-      "Per share": 1.0885,
-      "Type": "DIVIDEND",
-      "Reference": "62057664-bad5-4b06-a553-98685dff3427",
-      "Name": "Procter & Gamble",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "ABT_US_EQ",
       "Paid on": "2026-08-17",
       "Amount": 0.62,
@@ -1136,14 +1136,25 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "MAIN_US_EQ",
-      "Paid on": "2026-08-14",
-      "Amount": 0.45,
-      "Quantity": 2.70722512,
-      "Per share": 0.265,
+      "Ticker": "PG_US_EQ",
+      "Paid on": "2026-08-17",
+      "Amount": 0.63,
+      "Quantity": 0.91637352,
+      "Per share": 1.0885,
       "Type": "DIVIDEND",
-      "Reference": "cc0b482f-a06f-4f72-83a7-7340c16bc200",
-      "Name": "Main Street Capital",
+      "Reference": "62057664-bad5-4b06-a553-98685dff3427",
+      "Name": "Procter & Gamble",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "O_US_EQ",
+      "Paid on": "2026-08-14",
+      "Amount": 0.39,
+      "Quantity": 2.27580753,
+      "Per share": 0.271,
+      "Type": "DIVIDEND",
+      "Reference": "b6656bb9-c232-4a78-9d14-820bac44748d",
+      "Name": "Realty Income",
       "Currency": "GBP"
     },
     {
@@ -1158,14 +1169,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "O_US_EQ",
+      "Ticker": "MAIN_US_EQ",
       "Paid on": "2026-08-14",
-      "Amount": 0.39,
-      "Quantity": 2.27580753,
-      "Per share": 0.271,
+      "Amount": 0.45,
+      "Quantity": 2.70722512,
+      "Per share": 0.265,
       "Type": "DIVIDEND",
-      "Reference": "b6656bb9-c232-4a78-9d14-820bac44748d",
-      "Name": "Realty Income",
+      "Reference": "cc0b482f-a06f-4f72-83a7-7340c16bc200",
+      "Name": "Main Street Capital",
       "Currency": "GBP"
     },
     {
@@ -1323,17 +1334,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "EMHGl_EQ",
-      "Paid on": "2026-07-29",
-      "Amount": 2.58,
-      "Quantity": 140.0,
-      "Per share": 0.0184,
-      "Type": "DIVIDEND",
-      "Reference": "8bf94af8-9604-40c5-977d-b7fde7129c3c",
-      "Name": "EMHGl_EQ",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "BNS_US_EQ",
       "Paid on": "2026-07-29",
       "Amount": 0.82,
@@ -1342,6 +1342,17 @@
       "Type": "DIVIDEND",
       "Reference": "ffe06540-3911-42ab-baf5-583730ec1ebf",
       "Name": "Bank of Nova Scotia",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "EMHGl_EQ",
+      "Paid on": "2026-07-29",
+      "Amount": 2.58,
+      "Quantity": 140.0,
+      "Per share": 0.0184,
+      "Type": "DIVIDEND",
+      "Reference": "8bf94af8-9604-40c5-977d-b7fde7129c3c",
+      "Name": "EMHGl_EQ",
       "Currency": "GBP"
     },
     {
@@ -1389,36 +1400,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ECL_US_EQ",
+      "Ticker": "O_US_EQ",
       "Paid on": "2026-07-15",
-      "Amount": 0.24,
-      "Quantity": 0.52336503,
-      "Per share": 0.73,
+      "Amount": 0.39,
+      "Quantity": 2.27580753,
+      "Per share": 0.271,
       "Type": "DIVIDEND",
-      "Reference": "fee8d17b-88ec-4c0e-b14b-044c8d5c1a4e",
-      "Name": "Ecolab",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "CAH_US_EQ",
-      "Paid on": "2026-07-15",
-      "Amount": 0.2,
-      "Quantity": 0.61215748,
-      "Per share": 0.5158,
-      "Type": "DIVIDEND",
-      "Reference": "51b14368-50d9-4247-8baa-aa1b7d8b9636",
-      "Name": "Cardinal Health",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "MAIN_US_EQ",
-      "Paid on": "2026-07-15",
-      "Amount": 0.45,
-      "Quantity": 2.70722512,
-      "Per share": 0.265,
-      "Type": "DIVIDEND",
-      "Reference": "b3512d2e-1ba0-444f-b956-b587d45d3e1f",
-      "Name": "Main Street Capital",
+      "Reference": "6b574070-c04b-43d1-89a8-1db16863757f",
+      "Name": "Realty Income",
       "Currency": "GBP"
     },
     {
@@ -1433,14 +1422,36 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "O_US_EQ",
+      "Ticker": "ECL_US_EQ",
       "Paid on": "2026-07-15",
-      "Amount": 0.39,
-      "Quantity": 2.27580753,
-      "Per share": 0.271,
+      "Amount": 0.24,
+      "Quantity": 0.52336503,
+      "Per share": 0.73,
       "Type": "DIVIDEND",
-      "Reference": "6b574070-c04b-43d1-89a8-1db16863757f",
-      "Name": "Realty Income",
+      "Reference": "fee8d17b-88ec-4c0e-b14b-044c8d5c1a4e",
+      "Name": "Ecolab",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "MAIN_US_EQ",
+      "Paid on": "2026-07-15",
+      "Amount": 0.45,
+      "Quantity": 2.70722512,
+      "Per share": 0.265,
+      "Type": "DIVIDEND",
+      "Reference": "b3512d2e-1ba0-444f-b956-b587d45d3e1f",
+      "Name": "Main Street Capital",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "CAH_US_EQ",
+      "Paid on": "2026-07-15",
+      "Amount": 0.2,
+      "Quantity": 0.61215748,
+      "Per share": 0.5158,
+      "Type": "DIVIDEND",
+      "Reference": "51b14368-50d9-4247-8baa-aa1b7d8b9636",
+      "Name": "Cardinal Health",
       "Currency": "GBP"
     },
     {
@@ -1488,17 +1499,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "KMB_US_EQ",
-      "Paid on": "2026-07-02",
-      "Amount": 1.14,
-      "Quantity": 1.39519521,
-      "Per share": 1.28,
-      "Type": "DIVIDEND",
-      "Reference": "6116ecdf-f353-4f1d-b8df-ea7eba848f56",
-      "Name": "Kimberly-Clark",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "CB_US_EQ",
       "Paid on": "2026-07-02",
       "Amount": 0.32,
@@ -1507,6 +1507,17 @@
       "Type": "DIVIDEND",
       "Reference": "0bce1753-a401-4df2-b08d-853968d366aa",
       "Name": "Chubb",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "KMB_US_EQ",
+      "Paid on": "2026-07-02",
+      "Amount": 1.14,
+      "Quantity": 1.39519521,
+      "Per share": 1.28,
+      "Type": "DIVIDEND",
+      "Reference": "6116ecdf-f353-4f1d-b8df-ea7eba848f56",
+      "Name": "Kimberly-Clark",
       "Currency": "GBP"
     },
     {
@@ -1543,6 +1554,17 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "EMHGl_EQ",
+      "Paid on": "2026-06-30",
+      "Amount": 2.34,
+      "Quantity": 140.0,
+      "Per share": 0.0167,
+      "Type": "DIVIDEND",
+      "Reference": "f4d0945e-9a69-4b0e-b885-634ded3540b7",
+      "Name": "EMHGl_EQ",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "PEP_US_EQ",
       "Paid on": "2026-06-30",
       "Amount": 0.82,
@@ -1573,17 +1595,6 @@
       "Type": "DIVIDEND",
       "Reference": "b5ffe93d-1119-4f46-96ba-23fb226bf507",
       "Name": "Gladstone Commercial",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "EMHGl_EQ",
-      "Paid on": "2026-06-30",
-      "Amount": 2.34,
-      "Quantity": 140.0,
-      "Per share": 0.0167,
-      "Type": "DIVIDEND",
-      "Reference": "f4d0945e-9a69-4b0e-b885-634ded3540b7",
-      "Name": "EMHGl_EQ",
       "Currency": "GBP"
     },
     {
@@ -1664,17 +1675,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "MCD_US_EQ",
-      "Paid on": "2026-06-16",
-      "Amount": 0.55,
-      "Quantity": 0.46439287,
-      "Per share": 1.86,
-      "Type": "DIVIDEND",
-      "Reference": "8b9f0d6c-c0f3-47c9-bbb4-d6b02beebce8",
-      "Name": "McDonald's",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "DUK_US_EQ",
       "Paid on": "2026-06-16",
       "Amount": 0.72,
@@ -1683,6 +1683,17 @@
       "Type": "DIVIDEND",
       "Reference": "2b90699e-f335-4bf1-9681-a6e2ece8a655",
       "Name": "Duke Energy",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "MCD_US_EQ",
+      "Paid on": "2026-06-16",
+      "Amount": 0.55,
+      "Quantity": 0.46439287,
+      "Per share": 1.86,
+      "Type": "DIVIDEND",
+      "Reference": "8b9f0d6c-c0f3-47c9-bbb4-d6b02beebce8",
+      "Name": "McDonald's",
       "Currency": "GBP"
     },
     {
@@ -1785,17 +1796,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "AGNC_US_EQ",
-      "Paid on": "2026-06-09",
-      "Amount": 0.95,
-      "Quantity": 12.39139416,
-      "Per share": 0.12,
-      "Type": "DIVIDEND",
-      "Reference": "bf9a70b2-eb8f-48b1-a530-ad508b90f6b8",
-      "Name": "AGNC Investment",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "JNJ_US_EQ",
       "Paid on": "2026-06-09",
       "Amount": 0.5,
@@ -1804,6 +1804,17 @@
       "Type": "DIVIDEND",
       "Reference": "3d1c544d-b1ba-417b-a804-17f21bd1b66a",
       "Name": "Johnson & Johnson",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "AGNC_US_EQ",
+      "Paid on": "2026-06-09",
+      "Amount": 0.95,
+      "Quantity": 12.39139416,
+      "Per share": 0.12,
+      "Type": "DIVIDEND",
+      "Reference": "bf9a70b2-eb8f-48b1-a530-ad508b90f6b8",
+      "Name": "AGNC Investment",
       "Currency": "GBP"
     },
     {
@@ -1840,28 +1851,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "EMHGl_EQ",
-      "Paid on": "2026-05-29",
-      "Amount": 2.6,
-      "Quantity": 140.0,
-      "Per share": 0.0186,
-      "Type": "DIVIDEND",
-      "Reference": "a5d078fd-fb99-4fec-b271-037e99aff7da",
-      "Name": "EMHGl_EQ",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "LTC_US_EQ",
-      "Paid on": "2026-05-29",
-      "Amount": 0.42,
-      "Quantity": 3.50957817,
-      "Per share": 0.19,
-      "Type": "DIVIDEND",
-      "Reference": "83301a00-ca44-4b60-9a78-24104232358a",
-      "Name": "LTC Properties",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "GOOD_US_EQ",
       "Paid on": "2026-05-29",
       "Amount": 0.68,
@@ -1881,6 +1870,28 @@
       "Type": "DIVIDEND",
       "Reference": "a66e412c-e557-4527-8f07-08e3c168bfd2",
       "Name": "CF Industries",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "LTC_US_EQ",
+      "Paid on": "2026-05-29",
+      "Amount": 0.42,
+      "Quantity": 3.50957817,
+      "Per share": 0.19,
+      "Type": "DIVIDEND",
+      "Reference": "83301a00-ca44-4b60-9a78-24104232358a",
+      "Name": "LTC Properties",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "EMHGl_EQ",
+      "Paid on": "2026-05-29",
+      "Amount": 2.6,
+      "Quantity": 140.0,
+      "Per share": 0.0186,
+      "Type": "DIVIDEND",
+      "Reference": "a5d078fd-fb99-4fec-b271-037e99aff7da",
+      "Name": "EMHGl_EQ",
       "Currency": "GBP"
     },
     {
