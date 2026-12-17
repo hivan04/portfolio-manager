@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T08:45:22.765725+00:00",
+  "generatedAt": "2026-12-17T00:26:42.338262+00:00",
   "currency": "GBP",
   "dividends": [
     {
-      "Ticker": "MCD_US_EQ",
-      "Paid on": "2026-12-15",
-      "Amount": 0.26,
-      "Quantity": 0.24236298,
-      "Per share": 1.93,
+      "Ticker": "DUK_US_EQ",
+      "Paid on": "2026-12-16",
+      "Amount": 0.66,
+      "Quantity": 1.11796351,
+      "Per share": 1.085,
       "Type": "DIVIDEND",
-      "Reference": "30f9ada7-dc2f-4a49-ba83-3a7934fcae15",
-      "Name": "McDonald's",
+      "Reference": "8f637f64-b200-4f1f-8513-96100a5c0a44",
+      "Name": "Duke Energy",
       "Currency": "GBP"
     },
     {
@@ -36,14 +36,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "MAIN_US_EQ",
+      "Ticker": "MCD_US_EQ",
       "Paid on": "2026-12-15",
-      "Amount": 0.39,
-      "Quantity": 2.70722512,
-      "Per share": 0.265,
+      "Amount": 0.26,
+      "Quantity": 0.24236298,
+      "Per share": 1.93,
       "Type": "DIVIDEND",
-      "Reference": "17dacce0-2efc-4d36-b3b4-676ee586b6e0",
-      "Name": "Main Street Capital",
+      "Reference": "30f9ada7-dc2f-4a49-ba83-3a7934fcae15",
+      "Name": "McDonald's",
       "Currency": "GBP"
     },
     {
@@ -58,14 +58,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "GOOGL_US_EQ",
-      "Paid on": "2026-12-14",
-      "Amount": 0.24,
-      "Quantity": 2.0,
-      "Per share": 0.22,
+      "Ticker": "MAIN_US_EQ",
+      "Paid on": "2026-12-15",
+      "Amount": 0.39,
+      "Quantity": 2.70722512,
+      "Per share": 0.265,
       "Type": "DIVIDEND",
-      "Reference": "3402cdef-dd1e-4208-ba4e-81be8dccce29",
-      "Name": "Alphabet (Class A)",
+      "Reference": "17dacce0-2efc-4d36-b3b4-676ee586b6e0",
+      "Name": "Main Street Capital",
       "Currency": "GBP"
     },
     {
@@ -80,6 +80,17 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "GOOGL_US_EQ",
+      "Paid on": "2026-12-14",
+      "Amount": 0.24,
+      "Quantity": 2.0,
+      "Per share": 0.22,
+      "Type": "DIVIDEND",
+      "Reference": "3402cdef-dd1e-4208-ba4e-81be8dccce29",
+      "Name": "Alphabet (Class A)",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "PPG_US_EQ",
       "Paid on": "2026-12-11",
       "Amount": 0.47,
@@ -88,28 +99,6 @@
       "Type": "DIVIDEND",
       "Reference": "d8c06b1e-2def-4cb4-9779-afc3e6994637",
       "Name": "PPG Industries",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "EMR_US_EQ",
-      "Paid on": "2026-12-10",
-      "Amount": 0.29,
-      "Quantity": 0.90543241,
-      "Per share": 0.595,
-      "Type": "DIVIDEND",
-      "Reference": "c895b046-64cf-43cb-9280-be541262c274",
-      "Name": "Emerson Electric",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "IBM_US_EQ",
-      "Paid on": "2026-12-10",
-      "Amount": 1.01,
-      "Quantity": 1.11022215,
-      "Per share": 1.69,
-      "Type": "DIVIDEND",
-      "Reference": "9f9e8729-5dcf-4207-95b2-3cc8ba390db4",
-      "Name": "IBM",
       "Currency": "GBP"
     },
     {
@@ -132,6 +121,28 @@
       "Type": "DIVIDEND",
       "Reference": "661b8ce9-31d2-47b1-a3ab-4d7c45c4c002",
       "Name": "Chevron",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "EMR_US_EQ",
+      "Paid on": "2026-12-10",
+      "Amount": 0.29,
+      "Quantity": 0.90543241,
+      "Per share": 0.595,
+      "Type": "DIVIDEND",
+      "Reference": "c895b046-64cf-43cb-9280-be541262c274",
+      "Name": "Emerson Electric",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "IBM_US_EQ",
+      "Paid on": "2026-12-10",
+      "Amount": 1.01,
+      "Quantity": 1.11022215,
+      "Per share": 1.69,
+      "Type": "DIVIDEND",
+      "Reference": "9f9e8729-5dcf-4207-95b2-3cc8ba390db4",
+      "Name": "IBM",
       "Currency": "GBP"
     },
     {
@@ -267,17 +278,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ABT_US_EQ",
-      "Paid on": "2026-11-16",
-      "Amount": 0.52,
-      "Quantity": 1.55804584,
-      "Per share": 0.63,
-      "Type": "DIVIDEND",
-      "Reference": "f2539508-07a9-44db-88c4-6e0cf6904f2b",
-      "Name": "Abbott Laboratories",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "PG_US_EQ",
       "Paid on": "2026-11-16",
       "Amount": 0.53,
@@ -286,6 +286,17 @@
       "Type": "DIVIDEND",
       "Reference": "dd8bce90-1dde-47d6-a5f8-7e116a31121d",
       "Name": "Procter & Gamble",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "ABT_US_EQ",
+      "Paid on": "2026-11-16",
+      "Amount": 0.52,
+      "Quantity": 1.55804584,
+      "Per share": 0.63,
+      "Type": "DIVIDEND",
+      "Reference": "f2539508-07a9-44db-88c4-6e0cf6904f2b",
+      "Name": "Abbott Laboratories",
       "Currency": "GBP"
     },
     {
@@ -399,17 +410,6 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "JPM_US_EQ",
-      "Paid on": "2026-11-02",
-      "Amount": 0.35,
-      "Quantity": 0.40867246,
-      "Per share": 1.65,
-      "Type": "DIVIDEND",
-      "Reference": "59af8158-09ca-4a0b-8f42-ffae32b78bd2",
-      "Name": "JPMorgan Chase & Co",
-      "Currency": "GBP"
-    },
-    {
       "Ticker": "BMY_US_EQ",
       "Paid on": "2026-11-02",
       "Amount": 0.82,
@@ -418,6 +418,17 @@
       "Type": "DIVIDEND",
       "Reference": "171169a2-f2f4-4183-8e9e-257a2b320c81",
       "Name": "Bristol-Myers Squibb",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "JPM_US_EQ",
+      "Paid on": "2026-11-02",
+      "Amount": 0.35,
+      "Quantity": 0.40867246,
+      "Per share": 1.65,
+      "Type": "DIVIDEND",
+      "Reference": "59af8158-09ca-4a0b-8f42-ffae32b78bd2",
+      "Name": "JPMorgan Chase & Co",
       "Currency": "GBP"
     },
     {
