@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T21:33:17.857125+00:00",
+  "generatedAt": "2026-12-20T21:50:15.652990+00:00",
   "summary": {
     "Account ID": 21467731,
     "Currency": "GBP",
-    "Total account value": 42687.84,
+    "Total account value": 42687.88,
     "Investments value": 42332.15,
     "Invested (cost basis)": 38376.42,
     "Unrealised P/L": 3955.73,
     "Unrealised P/L %": 0.1030770978637403,
     "Realised P/L (all time)": 1551.3,
-    "Cash available to trade": 355.69,
+    "Cash available to trade": 355.73,
     "Cash in pies": 0.0,
     "Cash reserved for orders": 0.0
   },
@@ -1173,15 +1173,15 @@
   ],
   "history": [
     {
-      "Date": "2026-12-19",
-      "Timestamp": "2026-12-19 21:33:17",
-      "Total value": 42687.84,
+      "Date": "2026-12-20",
+      "Timestamp": "2026-12-20 21:50:15",
+      "Total value": 42687.88,
       "Investments value": 42332.15,
       "Invested (cost basis)": 38376.42,
       "Unrealised P/L": 3955.73,
       "Unrealised P/L %": 0.1030770978637403,
       "Realised P/L": 1551.3,
-      "Cash": 355.69,
+      "Cash": 355.73,
       "Positions": 68
     }
   ]
