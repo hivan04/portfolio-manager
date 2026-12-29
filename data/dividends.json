@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-29T02:01:57.029650+00:00",
+  "generatedAt": "2026-12-29T23:49:54.026211+00:00",
   "currency": "GBP",
   "dividends": [
+    {
+      "Ticker": "TROW_US_EQ",
+      "Paid on": "2026-12-29",
+      "Amount": 0.45,
+      "Quantity": 0.63221571,
+      "Per share": 1.3,
+      "Type": "DIVIDEND",
+      "Reference": "8ee9be83-eee5-4cef-bb73-c94008f1a45f",
+      "Name": "T Rowe Price",
+      "Currency": "GBP"
+    },
     {
       "Ticker": "MAIN_US_EQ",
       "Paid on": "2026-12-28",
@@ -355,14 +366,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "O_US_EQ",
+      "Ticker": "ADC_US_EQ",
       "Paid on": "2026-11-13",
-      "Amount": 0.33,
-      "Quantity": 2.27580753,
-      "Per share": 0.2715,
+      "Amount": 0.27,
+      "Quantity": 1.85908491,
+      "Per share": 0.271,
       "Type": "DIVIDEND",
-      "Reference": "bb26a9ff-2fe8-44a7-b7a9-f5b54e1bd7d7",
-      "Name": "Realty Income",
+      "Reference": "4b2230e6-daa5-476d-96af-a68fa10aa68a",
+      "Name": "Agree Realty",
       "Currency": "GBP"
     },
     {
@@ -377,14 +388,14 @@
       "Currency": "GBP"
     },
     {
-      "Ticker": "ADC_US_EQ",
+      "Ticker": "O_US_EQ",
       "Paid on": "2026-11-13",
-      "Amount": 0.27,
-      "Quantity": 1.85908491,
-      "Per share": 0.271,
+      "Amount": 0.33,
+      "Quantity": 2.27580753,
+      "Per share": 0.2715,
       "Type": "DIVIDEND",
-      "Reference": "4b2230e6-daa5-476d-96af-a68fa10aa68a",
-      "Name": "Agree Realty",
+      "Reference": "bb26a9ff-2fe8-44a7-b7a9-f5b54e1bd7d7",
+      "Name": "Realty Income",
       "Currency": "GBP"
     },
     {
@@ -396,17 +407,6 @@
       "Type": "DIVIDEND",
       "Reference": "e4256b1b-e49a-4908-b8de-4dab10676ea1",
       "Name": "General Dynamics",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "AGNC_US_EQ",
-      "Paid on": "2026-11-10",
-      "Amount": 0.83,
-      "Quantity": 13.30225117,
-      "Per share": 0.12,
-      "Type": "DIVIDEND",
-      "Reference": "fec9ff58-4bfc-4f97-9d6d-9835e584f649",
-      "Name": "AGNC Investment",
       "Currency": "GBP"
     },
     {
@@ -429,6 +429,17 @@
       "Type": "DIVIDEND",
       "Reference": "ebb55fb2-97cf-419a-9c45-6d9eabfe04d3",
       "Name": "AXP_US_EQ",
+      "Currency": "GBP"
+    },
+    {
+      "Ticker": "AGNC_US_EQ",
+      "Paid on": "2026-11-10",
+      "Amount": 0.83,
+      "Quantity": 13.30225117,
+      "Per share": 0.12,
+      "Type": "DIVIDEND",
+      "Reference": "fec9ff58-4bfc-4f97-9d6d-9835e584f649",
+      "Name": "AGNC Investment",
       "Currency": "GBP"
     },
     {
@@ -465,6 +476,17 @@
       "Currency": "GBP"
     },
     {
+      "Ticker": "BMY_US_EQ",
+      "Paid on": "2026-11-02",
+      "Amount": 0.82,
+      "Quantity": 2.50421091,
+      "Per share": 0.63,
+      "Type": "DIVIDEND",
+      "Reference": "171169a2-f2f4-4183-8e9e-257a2b320c81",
+      "Name": "Bristol-Myers Squibb",
+      "Currency": "GBP"
+    },
+    {
       "Ticker": "TD_US_EQ",
       "Paid on": "2026-11-02",
       "Amount": 0.59,
@@ -484,17 +506,6 @@
       "Type": "DIVIDEND",
       "Reference": "59af8158-09ca-4a0b-8f42-ffae32b78bd2",
       "Name": "JPMorgan Chase & Co",
-      "Currency": "GBP"
-    },
-    {
-      "Ticker": "BMY_US_EQ",
-      "Paid on": "2026-11-02",
-      "Amount": 0.82,
-      "Quantity": 2.50421091,
-      "Per share": 0.63,
-      "Type": "DIVIDEND",
-      "Reference": "171169a2-f2f4-4183-8e9e-257a2b320c81",
-      "Name": "Bristol-Myers Squibb",
       "Currency": "GBP"
     },
     {
